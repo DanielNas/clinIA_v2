@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
+    <color name="azul_principal">#2196F3</color> <!-- Azul padrão -->
     <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="gray">#FFBDBDBD</color>
+    <color name="gray_light">#D3D3D3</color>
+    <color name="red_500">#FF5555</color>
 </resources>
