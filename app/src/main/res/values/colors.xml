@@ -6,4 +6,6 @@
     <color name="gray">#FFBDBDBD</color>
     <color name="gray_light">#D3D3D3</color>
     <color name="red_500">#FF5555</color>
+    <color name="green">#7DFABE</color>
+    <color name="teal_700">#00796B</color>
 </resources>

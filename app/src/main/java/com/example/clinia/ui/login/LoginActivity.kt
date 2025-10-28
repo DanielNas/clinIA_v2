@@ -6,8 +6,8 @@ import android.widget.Button
 import android.widget.EditText
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
+import com.example.clinia.MainActivity
 import com.example.clinia.ui.cadastro.CadastroActivity
-import com.example.clinia.ui.dashboard.DashboardActivity
 import com.example.clinia.ui.recuperarSenha.RecuperarSenhaActivity
 import com.example.clinia.R
 
@@ -28,7 +28,7 @@ class LoginActivity : AppCompatActivity() {
             val pass = senha.text.toString()
 
             if (user == "admin" && pass == "123") {
-                startActivity(Intent(this, DashboardActivity::class.java))
+                startActivity(Intent(this, MainActivity::class.java))
                 finish()
             } else {
                 Toast.makeText(this, "Login incorreto", Toast.LENGTH_SHORT).show()

@@ -13,11 +13,6 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.ClinIA">
 
-        <!-- Tela inicial do app -->
-        <activity
-            android:name=".ui.dashboard.DashboardActivity"
-            android:exported="true" />
-
         <!-- Tela de Login -->
         <activity
             android:name=".ui.login.LoginActivity"
@@ -44,6 +39,10 @@
 
         <!-- Tela de Gestao Financeira -->
         <activity android:name=".ui.financeiro.FinanceiroActivity"
+            android:exported="true" />
+
+        <!-- Tela de Configurações -->
+        <activity android:name=".ui.configuracoes.ConfiguracoesActivity"
             android:exported="true" />
 
         <!-- MainActivity como launcher -->

@@ -8,7 +8,7 @@ import com.example.clinia.model.Compromisso
 import com.example.clinia.model.Lancamento
 import com.example.clinia.model.Paciente
 
-@Database(entities = [Paciente::class, Lancamento::class, Compromisso::class], version = 1)
+@Database(entities = [Paciente::class, Lancamento::class, Compromisso::class], version = 2)
 abstract class AppDatabase : RoomDatabase() {
     abstract fun pacienteDao(): PacienteDao
     abstract fun lancamentoDao(): LancamentoDao
@@ -25,6 +25,7 @@ abstract class AppDatabase : RoomDatabase() {
                     AppDatabase::class.java,
                     "clinIA_database"
                 ).allowMainThreadQueries() // Para MVP simples
+                    .fallbackToDestructiveMigration() // Descartar o banco antigo e recriar do zero
                     .build()
                 INSTANCE = instance
                 instance
