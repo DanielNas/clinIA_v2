@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <EditText android:id="@+id/etTipo" android:hint="Tipo (Entrada/Saída)" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etCategoria" android:hint="Categoria" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etValor" android:hint="Valor" android:inputType="numberDecimal" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etData" android:hint="Data (dd/mm/aaaa)" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/etDescricao" android:hint="Descrição" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>
